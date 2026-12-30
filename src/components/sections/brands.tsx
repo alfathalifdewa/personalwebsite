@@ -23,7 +23,7 @@ export function Brands() {
 
           {/* Scrolling content */}
           <motion.div
-            animate={{ x: [0, -1000] }}
+            animate={{ x: [0, -2000] }}
             transition={{
               repeat: Infinity,
               duration: 30,

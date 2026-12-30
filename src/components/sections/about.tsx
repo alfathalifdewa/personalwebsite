@@ -24,11 +24,11 @@ export function About() {
           <div className="space-y-6">
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-secondary text-secondary-foreground p-6 brutal-card flex flex-col justify-center items-center text-center group hover:bg-primary hover:text-primary-foreground transition-colors duration-300">
-                <span className="text-4xl font-black mb-2">3+</span>
+                <span className="text-4xl font-black mb-2">2+</span>
                 <span className="font-bold">Years Experience</span>
               </div>
               <div className="bg-secondary text-secondary-foreground p-6 brutal-card flex flex-col justify-center items-center text-center group hover:bg-primary hover:text-primary-foreground transition-colors duration-300">
-                <span className="text-4xl font-black mb-2">10+</span>
+                <span className="text-4xl font-black mb-2">7+</span>
                 <span className="font-bold">Projects Built</span>
               </div>
             </div>

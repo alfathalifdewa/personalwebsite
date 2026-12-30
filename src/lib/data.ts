@@ -12,7 +12,7 @@ export const PORTFOLIO_DATA = {
     name: "Alfathalif Dewa Listyoka",
     role: "Software Engineer",
     tagline: "Kukira nge-bug, ternyata Backburner",
-    bio: "I am a passionate software engineer focused on building robust, scalable, and visually appealing web applications. I enjoy tackling complex problems, learning new technologies, and continuously improving my craft.",
+    bio: "A 2025 Informatics Engineering graduate from Universitas Indraprasta PGRI with experience in backend development, data management, and digital content operations. Skilled in developing REST APIs using Express.js, managing databases, and supporting application deployment and maintenance. Also experienced in metadata management, EPG (Electronic Program Guide) compilation, and digital asset administration within operational environments.",
     avatarUrl: "/images/ProfilePicLogo.png",
     contactEmail: "alfathalifdewa02@gmail.com",
   },
@@ -117,12 +117,12 @@ export const PORTFOLIO_DATA = {
   projects: [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "A full-stack e-commerce solution with modern UI, secure payment integration, and a comprehensive admin dashboard.",
+      title: "Ruang Cerita",
+      description: "A website where you can share stories, vent, talk about your mood for the day, or find someone to confide in.",
       techStack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
-      githubUrl: "https://github.com/alfathalifdewa",
-      liveUrl: "https://example.com",
-      image: "/images/project/VEGESALE.svg",
+      githubUrl: "https://github.com/alfathalifdewa/ruang-cerita",
+      liveUrl: "https://ruang-cerita-delta.vercel.app/",
+      image: "/images/project/ruang.png",
     },
     {
       id: 2,
@@ -220,6 +220,18 @@ export const PORTFOLIO_DATA = {
       degree: "Software Engineering",
       duration: "2018 - 2021",
     },
+    {
+      id: 3,
+      institution: "SMPN 3 Cibinong",
+      degree: "Junior High School",
+      duration: "2015 - 2018",
+    },
+    {
+      id: 4,
+      institution: "SDN Karadenan Kaum",
+      degree: "Elementary School",
+      duration: "2009 - 2015",
+    },
   ],
 
   caseStudies: [
@@ -248,8 +260,12 @@ export const PORTFOLIO_DATA = {
         "Metadata Management",
         "Content Validation",
         "File Management",
-        ],
-      image: "/images/case-study-placeholder.svg",
+      ],
+      images: [
+        "/images/project/sskumulate.jpeg",
+        "/images/project/ssexcel.png"
+      ],
+      image: "/images/project/sskumulate.jpeg",
     },
     {
       id: 2,

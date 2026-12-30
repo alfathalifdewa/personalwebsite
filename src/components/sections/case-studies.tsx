@@ -97,30 +97,33 @@ export function CaseStudies() {
                 </div>
 
                 {/* Visual / Screenshot */}
-                <div className="flex-1 w-full">
-                  <div className="relative aspect-video rounded-xl overflow-hidden border-4 border-black brutal-shadow-sm bg-muted group hover:-translate-y-2 hover:-translate-x-2 hover:brutal-shadow transition-all duration-300">
-                    {/* Grid Background */}
-                    <div className="absolute inset-0 bg-[radial-gradient(#000_1px,transparent_1px)] dark:bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] opacity-10" />
-                    
-                    {/* Mac-like window controls for aesthetic */}
-                    <div className="absolute top-0 inset-x-0 h-10 bg-background border-b-4 border-black flex items-center px-4 gap-2 z-20">
-                      <div className="w-3.5 h-3.5 rounded-full bg-destructive border-2 border-black" />
-                      <div className="w-3.5 h-3.5 rounded-full bg-yellow-400 border-2 border-black" />
-                      <div className="w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-black" />
-                      <div className="ml-auto font-mono text-xs font-bold opacity-50 px-2 py-1 bg-muted rounded brutal-border">{study.category} Mockup</div>
-                    </div>
+                <div className="flex-[1.2] w-full flex flex-col gap-8">
+                  {/* @ts-ignore */}
+                  {(study.images || [study.image]).map((imgSrc: string, imgIndex: number) => (
+                    <div key={imgIndex} className="relative rounded-xl overflow-hidden border-4 border-black brutal-shadow-sm bg-muted group hover:-translate-y-2 hover:-translate-x-2 hover:brutal-shadow transition-all duration-300">
+                      {/* Grid Background */}
+                      <div className="absolute inset-0 bg-[radial-gradient(#000_1px,transparent_1px)] dark:bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] opacity-10" />
+                      
+                      {/* Mac-like window controls for aesthetic */}
+                      <div className="absolute top-0 inset-x-0 h-10 bg-background border-b-4 border-black flex items-center px-4 gap-2 z-20">
+                        <div className="w-3.5 h-3.5 rounded-full bg-destructive border-2 border-black" />
+                        <div className="w-3.5 h-3.5 rounded-full bg-yellow-400 border-2 border-black" />
+                        <div className="w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-black" />
+                        <div className="ml-auto font-mono text-xs font-bold opacity-50 px-2 py-1 bg-muted rounded brutal-border">{study.category} Mockup</div>
+                      </div>
 
-                    <div className="w-full h-full pt-10 relative overflow-hidden bg-white/50">
-                        <img 
-                            src={study.image} 
-                            alt={study.title}
-                            className="w-full h-full object-contain p-4 transition-transform duration-700 group-hover:scale-105"
-                            onError={(e) => {
-                            (e.target as HTMLImageElement).src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="none"><rect width="100%" height="100%" fill="%23eee"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="%23aaa">Dashboard / Visualization Mockup</text></svg>';
-                            }}
-                        />
+                      <div className="w-full pt-10 relative overflow-hidden bg-white/50">
+                          <img 
+                              src={imgSrc} 
+                              alt={`${study.title} ${imgIndex + 1}`}
+                              className="w-full h-auto block object-cover transition-transform duration-700 group-hover:scale-105"
+                              onError={(e) => {
+                              (e.target as HTMLImageElement).src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="none"><rect width="100%" height="100%" fill="%23eee"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="%23aaa">Dashboard / Visualization Mockup</text></svg>';
+                              }}
+                          />
+                      </div>
                     </div>
-                  </div>
+                  ))}
                 </div>
               </motion.div>
             );
